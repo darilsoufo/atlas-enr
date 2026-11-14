@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!-- En-tête du document : contient les métadonnées, non affichées dans la page -->
+
+<head>
+    <!-- Définit l'encodage des caractères en UTF-8 -->
+    <meta charset="UTF-8">
+    <!-- Rend la page responsive sur mobile (largeur = celle de l'appareil, zoom initial 1.0) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre affiché dans l'onglet du navigateur -->
+    <title>Atlas ENR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Corps du document : contient tout le contenu visible de la page -->
+
+<body>
+    <!-- En-tête visuel de la page (titre et sous-titre du site) -->
+    <header>
+        <!-- Titre principal de niveau 1 -->
+        <h1>Atlas ENR</h1>
+        <!-- Paragraphe de description/sous-titre -->
+        <p>Suivi des projets d'énergie renouvelable</p>
+    </header>
+
+    <!-- Contenu principal de la page -->
+    <main>
+        <section class="fiche">
+            <!-- Titre de niveau 2 : nom du projet -->
+            <h2>Parc solaire des grandes terres</h2>
+            <!-- Paragraphe indiquant le statut du projet, mis en valeur avec <strong> -->
+            <p>Statut : <strong class="badge badge-autorise">Autorisé</strong></p>
+
+            <!-- Titre de niveau 3 : section des caractéristiques -->
+            <h3>Caractéristiques</h3>
+
+            <!-- Tableau présentant les caractéristiques du projet sous forme clé/valeur -->
+            <table>
+                <!-- Ligne du tableau -->
+                <tr>
+                    <!-- Cellule d'en-tête (libellé) -->
+                    <th scope="row">Filière</th>
+                    <!-- Cellule de donnée (valeur) -->
+                    <td>Photovoltaïque au sol</td>
+                </tr>
+                <tr>
+                    <th scope="row">Puissance</th>
+                    <td>120 MW</td>
+                </tr>
+                <tr>
+                    <th scope="row">Commune</th>
+                    <td>Exemple-sur-Loire</td>
+                </tr>
+                <tr>
+                    <th scope="row">Date de création</th>
+                    <td><time datetime="2026-11-10">10 novembre 2026</time></td>
+                </tr>
+            </table>
+
+            <!-- Titre de niveau 3 : section du point de raccordement -->
+            <h3>Point de raccordement</h3>
+            <!-- Liste non ordonnée (à puces) des informations de raccordement -->
+            <ul>
+                <!-- Élément de liste -->
+                <li>Gestionnaire : RTE</li>
+                <li>Niveau de tension : HTB</li>
+                <li>Poste source : à déterminer</li>
+            </ul>
+
+            <h3>Contraintes identifiées</h3>
+            <ul>
+                <li>Zone humide</li>
+                <li>Zone Natura 2000</li>
+                <li>Zone de protection des monuments historiques</li>
+            </ul>
+
+            <a href="https://www.ign.fr" target="_blank" rel="noopener noreferrer">Site de l'IGN</a>
+        </section>
+        <div id="carte" class="carte">
+            <p>La carte arrivera en version 0.2</p>
+        </div>
+    </main>
+
+</body>
+
+</html>

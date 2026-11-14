@@ -1,0 +1,100 @@
+/* ---------- Page entière ---------- */
+body {
+    margin: 0;                                   /* supprime la marge blanche par défaut du navigateur */
+    font-family: system-ui, Arial, sans-serif;   /* police moderne, Arial en secours */
+    background: #f4f6f8;                         /* fond gris très clair */
+    color: #1f2933;                              /* couleur du texte, gris foncé */
+}
+
+/* ---------- Bandeau du haut ---------- */
+header {
+    background: #1f4e79;   /* bleu foncé */
+    color: white;
+    padding: 16px 24px;    /* marge intérieure : 16 px en haut et en bas, 24 px à gauche et à droite */
+}
+
+header h1 {                /* seulement le h1 qui est DANS le header */
+    margin: 0;
+}
+
+header p {
+    margin: 4px 0 0;       /* 4 px au-dessus, 0 ailleurs */
+    opacity: 0.85;         /* texte légèrement transparent */
+}
+
+/* ---------- Mise en page : la fiche et la carte côte à côte ---------- */
+main {
+    display: flex;         /* place les enfants (fiche et carte) côte à côte */
+    gap: 24px;             /* espace entre les deux */
+    padding: 24px;
+}
+
+.fiche {
+    flex: 1;                                     /* prend 1 part de la largeur */
+    background: white;
+    padding: 20px;
+    border-radius: 8px;                          /* coins arrondis */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);    /* légère ombre */
+}
+
+.carte {
+    flex: 2;                   /* prend 2 parts : deux fois plus large que la fiche */
+    min-height: 400px;
+    background: #dde3ea;
+    border-radius: 8px;
+    display: flex;             /* sert ici à centrer le texte dans la boîte */
+    align-items: center;       /* centrage vertical */
+    justify-content: center;   /* centrage horizontal */
+    color: #52606d;
+}
+
+/* ---------- Contenu de la fiche ---------- */
+h2 {
+    margin-top: 0;
+    color: #1f4e79;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;   /* fusionne les bordures des cellules */
+}
+
+th, td {                         /* la virgule applique la règle aux deux */
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #e4e7eb;
+}
+
+th {
+    width: 45%;
+    color: #52606d;
+}
+
+tr:hover {                       /* une ligne du tableau survolée par la souris */
+    background: #f0f4f8;         /* fond gris-bleu très clair */
+}
+
+/* ---------- Badges de statut ---------- */
+.badge {                         /* la forme, commune à tous les statuts */
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+}
+
+.badge-etudes {                  /* la couleur propre au statut « En études » */
+    background: #fff3cd;
+    color: #8a6100;
+}
+
+.badge-autorise {
+    background: #a2eeb5;
+    color: #05860b; 
+}
+
+/* ---------- Écrans étroits (téléphones, petites tablettes) ---------- */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;  /* empile la fiche et la carte au lieu de les aligner */
+    }
+}
