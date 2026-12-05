@@ -27,9 +27,9 @@
     <main>
         <section class="fiche">
             <!-- Titre de niveau 2 : nom du projet -->
-            <h2>Parc solaire des grandes terres</h2>
+            <h2 id="projet-nom"></h2>
             <!-- Paragraphe indiquant le statut du projet, mis en valeur avec <strong> -->
-            <p>Statut : <strong class="badge badge-autorise">Autorisé</strong></p>
+            <p>Statut : <strong id="projet-statut" class="badge badge-autorise"></strong></p>
 
             <!-- Titre de niveau 3 : section des caractéristiques -->
             <h3>Caractéristiques</h3>
@@ -41,19 +41,28 @@
                     <!-- Cellule d'en-tête (libellé) -->
                     <th scope="row">Filière</th>
                     <!-- Cellule de donnée (valeur) -->
-                    <td>Photovoltaïque au sol</td>
+                    <td id="projet-filiere"></td>
                 </tr>
                 <tr>
                     <th scope="row">Puissance</th>
-                    <td>120 MW</td>
+                    <td id="projet-puissance"></td>
                 </tr>
                 <tr>
                     <th scope="row">Commune</th>
-                    <td>Exemple-sur-Loire</td>
+                    <td id="projet-commune"></td>
                 </tr>
                 <tr>
                     <th scope="row">Date de création</th>
                     <td><time datetime="2026-11-10">10 novembre 2026</time></td>
+                </tr>
+                <tr>
+                    <th scope="row">Surface</th>
+                    <td id="projet-surface"></td>
+                </tr>
+                <tr>
+                    <th scope="row">Densité</th>
+                    
+                    <td id="projet-densite"></td>
                 </tr>
             </table>
 
