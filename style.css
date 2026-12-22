@@ -89,7 +89,22 @@ tr:hover {                       /* une ligne du tableau survolée par la souris
 
 .badge-autorise {
     background: #a2eeb5;
-    color: #05860b; 
+    color: #1e6b34;
+}
+
+.badge-construit {               /* la couleur propre au statut « Construit » */
+    background: #d6e4f5;         /* fond bleu clair */
+    color: #1f4e79;              /* texte bleu foncé */
+}
+
+.badge-abandonne {               /* la couleur propre au statut « Abandonné » */
+    background: #f8d7da;         /* fond rouge clair */
+    color: #842029;              /* texte rouge foncé */
+}
+
+.badge-defaut {
+    background: #e4e7eb;
+    color: #3e4c59;
 }
 
 /* ---------- Écrans étroits (téléphones, petites tablettes) ---------- */
