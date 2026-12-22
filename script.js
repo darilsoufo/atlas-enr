@@ -11,7 +11,7 @@ const projet = {
 };
 
 function calculerDensite(puissanceMw, surfaceHa) {
-    return (puissanceMw / surfaceHa);
+    return puissanceMw / surfaceHa;
 }
 
 // Renvoie la classe CSS qui correspond à un statut
@@ -42,7 +42,10 @@ document.getElementById("projet-puissance").textContent = `${projet.puissanceMw}
 document.getElementById("projet-commune").textContent = projet.commune;
 
 document.getElementById("projet-surface").textContent = `${projet.surfaceHa} ha`;
-document.getElementById("projet-densite").textContent = `${calculerDensite(projet.puissanceMw, projet.surfaceHa).toFixed(2)} MW/ha`;
+// Densité : calcul (nombre), puis formatage à la française (texte), puis affichage
+const densite = calculerDensite(projet.puissanceMw, projet.surfaceHa);
+const densiteTexte = densite.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+document.getElementById("projet-densite").textContent = `${densiteTexte} MW/ha`;
 
 // Applique la bonne couleur au badge
 const badge = document.getElementById("projet-statut");
