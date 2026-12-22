@@ -45,8 +45,13 @@ document.getElementById("projet-surface").textContent = `${projet.surfaceHa} ha`
 // Densité : calcul (nombre), puis formatage à la française (texte), puis affichage
 const densite = calculerDensite(projet.puissanceMw, projet.surfaceHa);
 const densiteTexte = densite.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
-document.getElementById("projet-densite").textContent = `${densiteTexte} MW/ha`;
+let texteAffiche = `${densiteTexte} MW/ha`;
 
+if (densite > 1.5) {
+    texteAffiche = texteAffiche + " (densité inhabituelle)";
+}
+
+document.getElementById("projet-densite").textContent = texteAffiche;
 // Applique la bonne couleur au badge
 const badge = document.getElementById("projet-statut");
 badge.className = "badge " + classeDuBadge(projet.statut);
